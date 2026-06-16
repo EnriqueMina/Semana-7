@@ -1,0 +1,1 @@
+Al consultar la ruta GET /reportes, el servidor devuelve todos los reportes almacenados en el array reportes. Cuando se registra un reporte mediante la ruta POST, este queda guardado temporalmente en memoria y aparece al consultar la ruta GET. Si no existen reportes registrados, la respuesta será una lista vacía.
